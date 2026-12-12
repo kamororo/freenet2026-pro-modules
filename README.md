@@ -8,9 +8,11 @@ Modules are `.promod.tar.xz` (USTAR tar + xz -6, single stream). v1.59 fixes the
 | module | file | size (bytes) | sha256 | what it adds |
 |---|---|---|---|---|
 | openvpn | `openvpn/openvpn-6.promod.tar.xz` | 2965840 | `3f1dcc3f10508580bfdbf795248a3f5a310adeacce6448e30571ddfff8f6ed34` | OpenVPN profiles (.ovpn import, free account, free-config fetch) |
-| firefox | `firefox/firefox-6.promod.tar.xz` | 19384968 | `1a866a0c77e603ae58f6613872b44e12e39f0e7b273a15cf24f8746a06e45a24` | Firefox VPN (Mozilla account, sing-box, 50 GB/month) |
+| firefox | `firefox/firefox-6.promod.tar.xz` | 11485184 | `6051436eca419d81b134931407a33ce4a0f3e311ab6bfabc5da7491f36f0d4ca` | Firefox VPN (Mozilla account, sing-box, 50 GB/month) |
 | lantern | `lantern/lantern-5.promod.tar.xz` | 15023444 | `c4a63b9d0c35d8364dbddc6ee0cc6786242102f3d651a0b12a82e2c4122a6bc7` | Lantern (Go core, smart routing) |
-| urnetwork | `urnetwork/urnetwork-6.promod.tar.xz` | 11934520 | `822eac98695b4151342d212914968bf979712bffa03387049172923b30b65e9c` | URnetwork (account + recovery phrase, Smart Iran) |
-| emergency | `emergency/emergency-5.promod.tar.xz` | 199960 | `2d38059d14a65bfb8c287a0f1bcac01793895005b61cc7a38e2ec874a9053e2c` | Emergency connect (one-tap best config, ping-sorted) |
+| urnetwork | `urnetwork/urnetwork-7.promod.tar.xz` | 11932744 | `96c5ac72cb47011c98c526849e32710500e8c3a01645c7fab62e59035deae2a2` | URnetwork (account + recovery phrase, Smart Iran) |
+| emergency | `emergency/emergency-6.promod.tar.xz` | 99268 | `eaa6b2745219138c414355624d38eccbf4bc356ef5c99bf828a47e4d22207673` | Emergency connect (one-tap best config, ping-sorted) |
+| cloudflare | `cloudflare/cloudflare-1.promod.tar.xz` | 218376 | `f8a4cecbe76dbce0c7189d7260a2d313dc26a6b2c8f01b89d3104e8f3b71b472` | Cloudflare (own-account panel, configs, Telegram proxy) |
+| v2ray | `v2ray/v2ray-1.promod.tar.xz` | 444752 | `4e4890f7522a1360de1f37b6d2923d11108d0d0251f205dab03ce8f96d8ded45` | v2ray (config list, free configs, subscriptions, speedtest) |
 
-Total of all 5 modules: 49508732 bytes.
+Total of all 5 modules: 42169608 bytes.
