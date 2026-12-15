@@ -1,20 +1,20 @@
 # freenet2026-pro-modules
 
-Downloadable Pro module files for FreeNet2026-simple **v1.79 (TEST ONLY)**.
+Downloadable Pro module files for FreeNet2026-simple **v1.81 (TEST ONLY)**.
 This repo holds module files only — app releases stay in `kamororo/freenet2026-simple` and the in-app updater never consults this repo, so v1.50 users receive nothing from here.
 
-Modules are `.promod.tar.xz` (USTAR tar + xz -6, single stream). 2026-12-15: new chain 1 section (combine two sections, chain 1 first hop + chain 2 through it) and chain-support updates emergency 9, v2ray 6, openvpn 14, lantern 10, cloudflare 5. Firefox, URnetwork and warp unchanged. The app fetches `modules.json`, then downloads `<id>/<fileName>` from `raw.githubusercontent.com/kamororo/freenet2026-pro-modules/main` and verifies SHA-256 + size before installing (fail closed). The old files are still in the tree for older test builds.
+Modules are `.promod.tar.xz` (USTAR tar + xz -6, single stream). 2026-12-15: Psiphon Pro UI fixes (chain 4, official Psiphon icon) and URnetwork usage-card fix (urnetwork 12). Firefox and warp unchanged. The app fetches `modules.json`, then downloads `<id>/<fileName>` from `raw.githubusercontent.com/kamororo/freenet2026-pro-modules/main` and verifies SHA-256 + size before installing (fail closed). The old files are still in the tree for older test builds.
 
 | module | file | size (bytes) | sha256 | what it adds |
 |---|---|---|---|---|
 | openvpn | `openvpn/openvpn-15.promod.tar.xz` | 3040224 | `52899ad9cfca854f413e86d670fc3d29a32cbb0adb78a4aab279068d3b10efbe` | OpenVPN profiles (.ovpn import, free account, free-config fetch) |
 | firefox | `firefox/firefox-12.promod.tar.xz` | 19444960 | `4d8c39b93ba2e5e034427c06688c8a63b38af853f2bde998518e79e416431572` | Firefox VPN (Mozilla account, sing-box, 50 GB/month) |
 | lantern | `lantern/lantern-11.promod.tar.xz` | 15035292 | `c9ba4564c226ced68fb6f6030ed1b2ac0564dc6c8140872b594f2ecf2ef515a9` | Lantern (Go core, smart routing) |
-| urnetwork | `urnetwork/urnetwork-11.promod.tar.xz` | 11931124 | `7cac1cbb02d4725d649d75302fe0a8677d8651cb71adda63f0f4c1775e615ce3` | URnetwork (account + recovery phrase, Smart Iran) |
+| urnetwork | `urnetwork/urnetwork-12.promod.tar.xz` | 11927796 | `42570f8eb899f7132637a4949de852ffe1a5bac1da0faf3dcf3d65dcee617a7b` | URnetwork (account + recovery phrase, Smart Iran) |
 | emergency | `emergency/emergency-10.promod.tar.xz` | 104116 | `1dcdda7a136ebb5fb154ec19756f36af5b1ba3a3c1534b1c320683a8c96b549a` | Emergency connect (one-tap best config, ping-sorted) |
 | cloudflare | `cloudflare/cloudflare-5.promod.tar.xz` | 184220 | `d8f7230b30c8fb7a4584ff30fe3e17b7a0f24509e860d03cf5d85148309f1098` | Cloudflare (own-account panel, configs, Telegram proxy) |
 | v2ray | `v2ray/v2ray-6.promod.tar.xz` | 389936 | `169714545d7ca5e48e5bacdc8c98587ab2338e002a239aac189eb434a6445d2c` | v2ray (config list, free configs, subscriptions, speedtest) |
-| chain | `chain/chain-3.promod.tar.xz` | 25140 | `e5def140ad879208f355609df41b89f1683b66f561488a97d2d633f63055ebdb` | Psiphon Pro (Psiphon through v2ray, Lantern, OpenVPN or Emergency connect) |
+| chain | `chain/chain-4.promod.tar.xz` | 25620 | `fb6d5cc2dd795875dcc7a1d782ba3667be7d44449bb783b9d1de51e4ee9b4d64` | Psiphon Pro (Psiphon through v2ray, Lantern, OpenVPN or Emergency connect) |
 | warp | `warp/warp-5.promod.tar.xz` | 6792 | `d6830224e68a8d88355cf6f1f1c4f433b96b9c61c5ac4694deddf42aaf6c548d` | Built-in WARP section (bundled in app, updatable) |
 
-Total of all modules: 50161804 bytes.
+Total of all modules: 50158956 bytes.
