@@ -7,14 +7,14 @@ Modules are `.promod.tar.xz` (USTAR tar + xz -6, single stream). 2026-12-15: new
 
 | module | file | size (bytes) | sha256 | what it adds |
 |---|---|---|---|---|
-| openvpn | `openvpn/openvpn-14.promod.tar.xz` | 3000012 | `371c2a5b34b7e2eee2c474d02e6cbde0780163398d5d55c1830fb11c1c3b40e2` | OpenVPN profiles (.ovpn import, free account, free-config fetch) |
+| openvpn | `openvpn/openvpn-15.promod.tar.xz` | 3040224 | `52899ad9cfca854f413e86d670fc3d29a32cbb0adb78a4aab279068d3b10efbe` | OpenVPN profiles (.ovpn import, free account, free-config fetch) |
 | firefox | `firefox/firefox-12.promod.tar.xz` | 19444960 | `4d8c39b93ba2e5e034427c06688c8a63b38af853f2bde998518e79e416431572` | Firefox VPN (Mozilla account, sing-box, 50 GB/month) |
-| lantern | `lantern/lantern-10.promod.tar.xz` | 15027588 | `0c25180f09e33cefa56dbeffc4880ab7bb195d324dc71adc4aa6c50ec5b53c49` | Lantern (Go core, smart routing) |
+| lantern | `lantern/lantern-11.promod.tar.xz` | 15035292 | `c9ba4564c226ced68fb6f6030ed1b2ac0564dc6c8140872b594f2ecf2ef515a9` | Lantern (Go core, smart routing) |
 | urnetwork | `urnetwork/urnetwork-11.promod.tar.xz` | 11931124 | `7cac1cbb02d4725d649d75302fe0a8677d8651cb71adda63f0f4c1775e615ce3` | URnetwork (account + recovery phrase, Smart Iran) |
-| emergency | `emergency/emergency-9.promod.tar.xz` | 102116 | `7386e1308e2b5f197455735d404dd4e9452e668c5fc30d41588284f3ff67d9e7` | Emergency connect (one-tap best config, ping-sorted) |
+| emergency | `emergency/emergency-10.promod.tar.xz` | 104116 | `1dcdda7a136ebb5fb154ec19756f36af5b1ba3a3c1534b1c320683a8c96b549a` | Emergency connect (one-tap best config, ping-sorted) |
 | cloudflare | `cloudflare/cloudflare-5.promod.tar.xz` | 184220 | `d8f7230b30c8fb7a4584ff30fe3e17b7a0f24509e860d03cf5d85148309f1098` | Cloudflare (own-account panel, configs, Telegram proxy) |
 | v2ray | `v2ray/v2ray-6.promod.tar.xz` | 389936 | `169714545d7ca5e48e5bacdc8c98587ab2338e002a239aac189eb434a6445d2c` | v2ray (config list, free configs, subscriptions, speedtest) |
-| chain | `chain/chain-1.promod.tar.xz` | 21796 | `e72744318e6852e5e032f3f816d349f1378054175ce303dfd3b80d9da1235645` | Chain connect (combine two sections: chain 1 first hop, chain 2 through it) |
+| chain | `chain/chain-2.promod.tar.xz` | 23792 | `6ac8a40fe558d587e7864af3aa6e87bcb12bdf551eacc74ba56268b080c64f89` | Psiphon Pro (Psiphon through v2ray, Lantern, OpenVPN or Emergency connect) |
 | warp | `warp/warp-5.promod.tar.xz` | 6792 | `d6830224e68a8d88355cf6f1f1c4f433b96b9c61c5ac4694deddf42aaf6c548d` | Built-in WARP section (bundled in app, updatable) |
 
-Total of all modules: 50108544 bytes.
+Total of all modules: 50160456 bytes.
