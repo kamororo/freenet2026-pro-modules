@@ -14,7 +14,7 @@ Modules are `.promod.tar.xz` (USTAR tar + xz -6, single stream). 2026-12-15: new
 | emergency | `emergency/emergency-10.promod.tar.xz` | 104116 | `1dcdda7a136ebb5fb154ec19756f36af5b1ba3a3c1534b1c320683a8c96b549a` | Emergency connect (one-tap best config, ping-sorted) |
 | cloudflare | `cloudflare/cloudflare-5.promod.tar.xz` | 184220 | `d8f7230b30c8fb7a4584ff30fe3e17b7a0f24509e860d03cf5d85148309f1098` | Cloudflare (own-account panel, configs, Telegram proxy) |
 | v2ray | `v2ray/v2ray-6.promod.tar.xz` | 389936 | `169714545d7ca5e48e5bacdc8c98587ab2338e002a239aac189eb434a6445d2c` | v2ray (config list, free configs, subscriptions, speedtest) |
-| chain | `chain/chain-2.promod.tar.xz` | 23792 | `6ac8a40fe558d587e7864af3aa6e87bcb12bdf551eacc74ba56268b080c64f89` | Psiphon Pro (Psiphon through v2ray, Lantern, OpenVPN or Emergency connect) |
+| chain | `chain/chain-3.promod.tar.xz` | 25140 | `e5def140ad879208f355609df41b89f1683b66f561488a97d2d633f63055ebdb` | Psiphon Pro (Psiphon through v2ray, Lantern, OpenVPN or Emergency connect) |
 | warp | `warp/warp-5.promod.tar.xz` | 6792 | `d6830224e68a8d88355cf6f1f1c4f433b96b9c61c5ac4694deddf42aaf6c548d` | Built-in WARP section (bundled in app, updatable) |
 
-Total of all modules: 50160456 bytes.
+Total of all modules: 50161804 bytes.
